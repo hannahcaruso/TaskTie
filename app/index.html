@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>TaskTie</title>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
 /* Palette: grassy lime greens · cherry/berry pinks · honeydew yellow */
 :root{--bg:#FAFCF3;--surface:#FFFFFF;--ink:#2C3A28;--muted:#5D6A57;
@@ -15,7 +15,7 @@
 html{font-size:var(--fs,17px)}
 *{box-sizing:border-box;margin:0;padding:0}
 body{background:var(--bg);color:var(--ink);font:400 1rem/1.6 Inter,system-ui,sans-serif}
-h1,h2,h3,.serif{font-family:'Playfair Display',Georgia,serif;font-weight:600;line-height:1.25}
+h1,h2,h3,.serif{font-family:Inter,system-ui,sans-serif;font-weight:700;letter-spacing:-.015em;line-height:1.25}
 a{color:var(--primary)}
 header{background:var(--surface);border-bottom:1px solid var(--border);position:sticky;top:0;z-index:5}
 .bar{max-width:1160px;margin:0 auto;padding:.85rem 1rem;display:flex;align-items:center;gap:.75rem;flex-wrap:wrap}
@@ -34,14 +34,14 @@ nav button{background:none;border:0;border-bottom:3px solid transparent;padding:
 nav button:hover{color:var(--ink)}
 nav button.on{color:var(--ink);border-color:var(--gold)}
 .n{display:inline-block;min-width:1.4rem;padding:0 .4rem;border-radius:1rem;font-size:.75rem;margin-left:.4rem;background:var(--roseBg);color:var(--roseT);text-align:center}
-main{max-width:1160px;margin:0 auto;padding:1.5rem 1rem 6rem}
-.card{background:var(--surface);border:1px solid var(--border);border-radius:1rem;padding:1.3rem 1.4rem;margin-bottom:1.15rem}
-.card h2{font-size:1.4rem;margin-bottom:.25rem}
+main{max-width:1160px;margin:0 auto;padding:1.2rem 1rem 6rem}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:1rem;padding:1.05rem 1.2rem;margin-bottom:.9rem}
+.card h2{font-size:1.15rem;margin-bottom:.2rem}
 .card h3{font-size:1.15rem;margin-bottom:.4rem}
 .head{display:flex;align-items:center;justify-content:space-between;gap:.6rem;flex-wrap:wrap;margin-bottom:.4rem}
 .hint{color:var(--muted);font-size:.9rem;margin-bottom:.9rem;max-width:70ch}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,19rem),1fr));gap:1.15rem}
-.g2{display:grid;grid-template-columns:1.4fr 1fr;gap:1.15rem}
+.g2{display:grid;grid-template-columns:1.4fr 1fr;gap:.9rem}
 @media(max-width:860px){.g2{grid-template-columns:1fr}}
 label{font-weight:600;font-size:.88rem;display:block;margin-bottom:.25rem}
 input,select,textarea{font:inherit;font-size:.95rem;padding:.6rem .75rem;border:1px solid var(--field);border-radius:.65rem;background:#fff;color:var(--ink);width:100%}
@@ -55,7 +55,7 @@ input:focus,select:focus,button:focus-visible,a:focus-visible{outline:3px solid 
 .btn.sm{padding:.4rem .8rem;font-size:.82rem;border-radius:.6rem}
 .btn.danger{background:#fff;color:var(--roseT);border:1px solid var(--rose)}
 .x{background:none;border:0;color:var(--muted);cursor:pointer;font-size:1.25rem;flex:none;padding:0 .3rem}
-.list>div{display:flex;align-items:center;gap:.65rem;padding:.75rem 0;border-bottom:1px solid var(--border);flex-wrap:wrap}
+.list>div{display:flex;align-items:center;gap:.65rem;padding:.55rem 0;border-bottom:1px solid var(--border);flex-wrap:wrap}
 .list>div:last-child{border-bottom:0}
 .grow{flex:1;min-width:11rem}
 .sub{color:var(--muted);font-size:.84rem}
@@ -69,7 +69,7 @@ input[type=checkbox]{width:1.25rem;height:1.25rem;accent-color:var(--primary);fl
 .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,10.5rem),1fr));gap:.75rem;margin-bottom:1.15rem}
 .stat{background:var(--surface);border:1px solid var(--border);border-top:4px solid var(--gold);border-radius:.9rem;padding:.85rem 1rem;cursor:pointer}
 .stat.alert{border-top-color:var(--rose)}
-.stat b{display:block;font:600 1.9rem 'Playfair Display',serif}
+.stat b{display:block;font:700 1.9rem Inter,sans-serif}
 .tl{display:grid;grid-template-columns:6.2rem 4.8rem 1fr auto;gap:.65rem;align-items:center;padding:.65rem 0;border-bottom:1px solid var(--border)}
 .tl input{padding:.4rem .5rem}
 .tm{font-weight:700;color:var(--primary)}
@@ -102,6 +102,37 @@ input[type=checkbox]{width:1.25rem;height:1.25rem;accent-color:var(--primary);fl
 .vmore{width:100%;padding-left:2rem}
 .vmore summary{cursor:pointer;color:var(--primary);font-weight:600;font-size:.85rem;padding:.2rem 0}
 .vmore .vmeta{padding-left:0;margin-top:.5rem}
+.hero2{display:grid;grid-template-columns:auto 1fr;gap:1.4rem;align-items:center;background:var(--grass);color:#fff;border-radius:1rem;padding:1.1rem 1.4rem;margin-bottom:.9rem}
+.cd{display:flex;align-items:center;gap:.85rem;padding-right:1.4rem;border-right:1px solid rgba(255,255,255,.2)}
+.cdn{font-size:3.4rem;font-weight:800;line-height:1;color:var(--lime);letter-spacing:-.03em}
+.cdl{font-weight:600;line-height:1.3}.cdl span{font-weight:400;color:#DDE8CC;font-size:.85rem}.cdl a{color:var(--lime)}
+.nx .lbl{font-size:.72rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#DDE8CC}
+.nx .nt{font-size:1.3rem;font-weight:700;margin:.1rem 0 .65rem;letter-spacing:-.01em}
+.nx .btn{background:var(--lime);color:var(--ink)}.nx .btn:hover{background:#B5DC85}
+.road{display:grid;grid-template-columns:repeat(6,1fr);position:relative;margin-top:.7rem}
+.road::before,.road::after{content:"";position:absolute;left:8.333%;top:1.02rem;height:4px;border-radius:2px}
+.road::before{right:8.333%;background:var(--waitBg)}
+.road::after{width:calc(83.333% * var(--fill) / 100);background:var(--gold)}
+.ms{text-align:center;position:relative;z-index:1;padding:0 .2rem}
+.ms .dot{width:2.2rem;height:2.2rem;border-radius:50%;display:grid;place-items:center;margin:0 auto .45rem;background:#fff;border:3px solid var(--field);font:700 .85rem Inter,sans-serif;color:var(--muted);padding:0}
+.ms button.dot{cursor:pointer}
+.ms b{display:block;font-size:.85rem;line-height:1.25}
+.ms span{display:block;font-size:.75rem;color:var(--muted);margin-top:.15rem}
+.ms.done .dot{background:var(--gold);border-color:var(--gold);color:#fff}
+.ms.nxt .dot{border-color:var(--primary);color:var(--primary);box-shadow:0 0 0 4px var(--olive)}
+.ms.nxt b{color:var(--primary)}
+.ms.late .dot{border-color:var(--rose);color:var(--roseT)}.ms.late span{color:var(--roseT);font-weight:600}
+.ms.wed .dot{border-color:var(--berryLt);color:var(--roseT)}
+.seg{display:inline-flex;gap:.15rem;background:var(--tanBg);border:1px solid var(--border);border-radius:.7rem;padding:.2rem}
+.seg button{background:none;border:0;border-radius:.5rem;padding:.35rem .8rem;font:600 .85rem Inter,sans-serif;color:var(--muted);cursor:pointer}
+.seg button.on{background:#fff;color:var(--ink);box-shadow:0 1px 3px rgba(44,58,40,.18)}
+@media(max-width:640px){.hero2{grid-template-columns:1fr;gap:.9rem}.cd{border-right:0;border-bottom:1px solid rgba(255,255,255,.2);padding:0 0 .9rem}
+ .road{grid-template-columns:1fr;row-gap:.5rem}
+ .road::before,.road::after{left:1.02rem;top:1.1rem;width:4px}
+ .road::before{right:auto;bottom:1.1rem;height:auto}
+ .road::after{height:calc((100% - 2.2rem) * var(--fill) / 100)}
+ .ms{display:grid;grid-template-columns:2.2rem 1fr;column-gap:.8rem;text-align:left;align-items:center}
+ .ms .dot{margin:0;grid-row:span 2}.ms span{margin:0}}
 .print-only{display:none}
 @media(max-width:640px){.tl{grid-template-columns:5.2rem 4rem 1fr}.tl .chip{grid-column:3;justify-self:start}.vmeta{padding-left:0}}
 @media print{body *{visibility:hidden}.print-only,.print-only *{visibility:visible}.print-only{display:block;position:absolute;left:0;top:0;width:100%;padding:20px}
@@ -182,7 +213,7 @@ const today=()=>new Date().toISOString().slice(0,10);
 const addDays=(d,n)=>{const x=new Date(d+"T12:00");x.setDate(x.getDate()+n);return x.toISOString().slice(0,10);};
 const sd=d=>d?new Date(d+"T12:00").toLocaleDateString(undefined,{month:"short",day:"numeric"}):"—";
 const isDue=v=>v.followUp||(v.nextCheck&&v.nextCheck<=today());
-function newWedding(name,date){const w={id:uid(),name,date,details:{},vendors:[],tasks:[],lessons:"",finalSent:false};S.weddings.push(w);
+function newWedding(name,date){const w={id:uid(),created:Date.now(),name,date,details:{},vendors:[],tasks:[],lessons:"",finalSent:false};S.weddings.push(w);
   (S.myGaps||[]).forEach(g=>{const t=addTask(w,g[0],g[1],g[2],0,0,"My standard tasks","Added from lessons learned");if(t)t.gap=true;});
   GAPS.forEach(g=>{const t=addTask(w,g[0],g[1],g[2],g[3],0,"Gaps to assign",g[4]);t.gap=true;});return w;}
 function addTask(w,name,time,dur,couple,custom,sec,note){
@@ -244,7 +275,10 @@ function openW(id){S.cur=id;S.tab="overview";render();scrollTo(0,0);}
 
 // ----- dashboard -----
 function dashboard(){
-  const ws=[...S.weddings].sort((a,b)=>(a.date||"9")<(b.date||"9")?-1:1);
+  const srt=S.sort||"soon",idx=w=>S.weddings.indexOf(w);
+  const ws=[...S.weddings].sort(srt==="new"?(a,b)=>(b.created||idx(b))-(a.created||idx(a))
+    :srt==="flags"?(a,b)=>stats(b).nf-stats(a).nf||((a.date||"9")<(b.date||"9")?-1:1)
+    :(a,b)=>(a.date||"9")<(b.date||"9")?-1:1);
   return`${S.hideTips?"":`<div class="tips"><div class="grow"><h3>How TaskTie works</h3><ol>
      <li><b>Create a wedding</b> and add its vendors. Their typical tasks load automatically.</li>
      <li><b>Email each vendor</b> their checklist link and tick "Emailed." They confirm what they'll handle.</li>
@@ -252,6 +286,7 @@ function dashboard(){
      <button class="x" title="Hide tips" onclick="S.hideTips=true;render()">×</button></div>`}
   <div class="head"><h1 class="serif" style="font-size:34px">Your weddings</h1>
    <div class="row" style="flex:none"><button class="btn ghost" onclick="demo()">Load demo weddings</button></div></div>
+  ${S.weddings.length>1?`<div style="display:flex;align-items:center;gap:.6rem;margin-bottom:.9rem;flex-wrap:wrap"><span class="sub" style="font-weight:600">Sort by</span><div class="seg" role="group" aria-label="Sort weddings">${[["soon","Soonest date"],["new","Newest added"],["flags","Most flags"]].map(([k,l])=>`<button class="${srt===k?"on":""}" aria-pressed="${srt===k}" onclick="S.sort='${k}';render()">${l}</button>`).join("")}</div></div>`:""}
   <div class="grid">${ws.map(w=>{const s=stats(w),d=daysTo(w.date);return`<div class="wcard" onclick="openW('${w.id}')">
     <div class="head"><h2 class="serif" style="font-size:22px">${esc(w.name)}</h2>${s.nf?`<span class="chip no">${s.nf} flag${s.nf>1?"s":""}</span>`:w.tasks.length?`<span class="chip ok">✓ No flags</span>`:""}</div>
     <div class="sub">${dateStr(w.date)}${d!==null?` · ${d>=0?d+" days to go":"past"}`:""}</div>
@@ -266,30 +301,42 @@ function dashboard(){
 // ----- wedding views -----
 const V={
 overview(w,s){
-  const steps=[["Added",w.vendors.length>0],["Emailed",w.vendors.length&&s.emailed===w.vendors.length],["Confirmed",s.total&&s.waitingV===0],["Flags fixed",w.tasks.length&&s.nf===0]];
-  const cur=steps.findIndex(x=>!x[1]);
+  const n=w.vendors.length,d=daysTo(w.date),F=s.F;
+  const steps=[n>0,n&&s.emailed===n,s.total&&s.waitingV===0,w.tasks.length&&s.nf===0];
+  const cur=steps.findIndex(x=>!x);
   const NEXT=[
-    ["Add your vendors","Each vendor's typical tasks load automatically.","Add vendors","vendors"],
-    [`Email ${w.vendors.length-s.emailed} vendor${w.vendors.length-s.emailed===1?"":"s"} their checklist`,"Copy each vendor's email and link on the Vendors tab, then tick “Emailed.”","Go to vendors","vendors"],
-    [`Waiting on ${s.waitingV} vendor${s.waitingV===1?"":"s"} to confirm`,s.recheck?`${s.recheck} task(s) changed and need re-confirming.`:"Open a vendor's checklist link to see what they see.","See vendors","vendors"],
-    [`Fix ${s.nf} flag${s.nf===1?"":"s"}`,"Tasks with no owner, two owners, or a time conflict.","Fix flags","tasks"],
-  ][cur]||["You're ready for the wedding day 🎉","Every task has one confirmed owner and no conflicts.","Open timeline","timeline"];
-  const d=daysTo(w.date),F=s.F,flagged=w.tasks.filter(t=>F[t.id]).slice(0,4);
-  const nextTasks=[...w.tasks].sort((a,b)=>toMin(a.time)-toMin(b.time)).slice(0,6);
-  return`<div class="next"><div class="sub">NEXT STEP</div><h2 class="serif" style="margin-bottom:12px">${NEXT[0]}</h2>
-    <button class="btn" onclick="go('${NEXT[3]}')">${NEXT[2]} →</button>
-    <div class="steps">${steps.map((x,i)=>`<span class="${x[1]?"done":i===cur?"cur":""}">${x[1]?"✓ ":""}${i+1}. ${x[0]}</span>`).join("")}</div></div>
-  <div class="stats">
-    <div class="stat" onclick="go('details')"><span class="sub">Days to go</span><b>${d===null?"—":d>=0?d:"Past"}</b></div>
-    <div class="stat" onclick="go('vendors')"><span class="sub">Emailed</span><b>${s.emailed}/${w.vendors.length}</b></div>
-    <div class="stat" onclick="go('vendors')"><span class="sub">Confirmed</span><b>${s.confirmed}/${s.total}</b></div>
-    <div class="stat ${s.nf?"alert":""}" onclick="go('tasks')"><span class="sub" style="color:${s.nf?"var(--coral)":"var(--sage2)"}">Flags</span><b>${s.nf}</b></div></div>
+    ["Add your vendors","Add vendors","vendors"],
+    [`Email ${n-s.emailed} vendor${n-s.emailed===1?"":"s"} their checklist`,"Go to vendors","vendors"],
+    [`Waiting on ${s.waitingV} vendor${s.waitingV===1?"":"s"} to confirm`,"See vendors","vendors"],
+    [`Fix ${s.nf} flag${s.nf===1?"":"s"}`,"Fix flags","tasks"],
+  ][cur]||["Everything's ready for the big day","Open timeline","timeline"];
+  const MS=[
+    {l:"Vendors added",wk:null,done:n>0},
+    {l:"Vendors emailed",wk:8,done:n>0&&s.emailed===n},
+    {l:"Vendors confirmed",wk:4,done:s.total>0&&s.waitingV===0},
+    {l:"Flags fixed",wk:2,done:w.tasks.length>0&&s.nf===0},
+    {l:"Timeline sent",wk:1,done:!!w.finalSent,manual:1},
+    {l:"Wedding day",wk:0,done:d!==null&&d<0,wed:1}];
+  let ni=MS.findIndex(m=>!m.done);const fill=ni<0?100:ni/(MS.length-1)*100;
+  const nodes=MS.map((m,i)=>{
+    const due=!w.date?"":m.wk===null?"Start":m.wk===0?sd(w.date):"By "+sd(addDays(w.date,-m.wk*7));
+    const late=!m.done&&m.wk&&d!==null&&d<=m.wk*7;
+    const cls=[m.done?"done":i===ni?"nxt":late?"late":"",m.wed?"wed":""].join(" ");
+    const face=m.done?"✓":m.wed?"♥":i+1;
+    const dot=m.manual?`<button class="dot" onclick="W().finalSent=!W().finalSent;render()" title="${m.done?"Mark as not sent":"Mark the timeline as sent"}" aria-label="${m.l}: ${m.done?"done":"click to mark done"}">${face}</button>`:`<span class="dot" aria-hidden="true">${face}</span>`;
+    return`<div class="ms ${cls}">${dot}<b>${m.l}</b><span>${due}${late?" · Overdue":""}</span></div>`;}).join("");
+  const wk=d>0?`${Math.floor(d/7)} weeks, ${d%7} day${d%7===1?"":"s"}`:"";
+  const flagged=w.tasks.filter(t=>F[t.id]).slice(0,4);
+  return`<div class="hero2">
+    <div class="cd"><div class="cdn">${d===null?"?":d>0?d:d===0?"🎉":"✓"}</div><div class="cdl">${d===null?`<a href="javascript:go('details')">Set the wedding date</a>`:d>0?`days to go<br><span>${wk} · ${sd(w.date)}</span>`:d===0?"It's the wedding day!":"Wedding complete"}</div></div>
+    <div class="nx"><div class="lbl">Next step</div><div class="nt">${NEXT[0]}</div><button class="btn" onclick="go('${NEXT[2]}')">${NEXT[1]} →</button></div></div>
+  <div class="card"><div class="head"><h2>Road to the wedding</h2>${ni>=0&&MS[ni].manual?`<span class="sub">Click step ${ni+1} once it's sent</span>`:""}</div>
+    <div class="road" style="--fill:${fill}">${nodes}</div></div>
   <div class="g2"><div>
-    <div class="card"><div class="head"><h2>To do now</h2>${s.nf?`<button class="btn sm ghost" onclick="go('tasks')">See all ${s.nf}</button>`:""}</div>
+    <div class="card"><div class="head"><h2>To do now</h2>${s.nf>4?`<button class="btn sm ghost" onclick="go('tasks')">See all ${s.nf}</button>`:""}</div>
       ${flagged.length?`<div class="list">${flagged.map(t=>`<div><div class="grow"><b>${esc(t.name)}</b><div class="sub">${fmt(toMin(t.time))}</div></div><span class="chip ${FL[F[t.id].k][0]}">${FL[F[t.id].k][1]}</span><button class="btn sm ghost" onclick="go('tasks')">Fix →</button></div>`).join("")}</div>`:`<p class="sub">✓ Nothing to fix.</p>`}</div>
   </div><div>
     ${checkins(w)}
-    ${checkpoints(w,s)}
   </div></div>`;
 },
 vendors(w,s){
