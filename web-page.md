@@ -47,18 +47,18 @@ You've emailed 14 vendors. The caterer thinks the venue is filling water glasses
 TaskTie replaces the email back-and-forth with a single checklist each vendor fills out. It catches every task no one claimed, or two vendors claimed, and builds your day-of timeline for you.
 
 ## 4. Features (3 white cards in a row; stacked on phones)
-- **Never start from scratch:** A full standard task list for every vendor type, plus suggestions for the tasks unique to this wedding.
+- **Never start from scratch:** A full standard task list for every vendor type, plus suggestions for this wedding. Add your own tasks and sort them into your own categories.
 - **Gaps get flagged:** A coral "No owner" or amber "Two owners" badge appears the moment a task needs you.
-- **Your timeline builds itself:** Each task gets a realistic default time, and when something changes, everything updates.
+- **Your timeline builds itself:** Every task gets a realistic default time, and a countdown shows what needs to be done by when. Change something and the vendor is asked to re-confirm.
 
 ## 5. How it works (numbered steps, sage circles)
-1. **Add your vendors:** TaskTie loads the right tasks for each one.
+1. **Add your wedding and vendors:** Enter the couple and date, then add vendors. TaskTie loads the right tasks for each one.
 2. **Send checklists:** Each vendor checks off what they'll handle. No email threads.
 3. **Fix the flags, get your timeline:** Assign what's left and print your day-of run sheet.
 
 ## 6. Why it matters (stat row, 3 columns)
 - **13:** average vendors per wedding ([The Knot / WeddingPro](https://pros.weddingpro.com/blog/entrepreneurship/real-wedding-study-vendor-insights/))
-- **~10 hours:** spent emailing vendors per wedding, at about 45 minutes each (planner experience)
+- **2 weeks:** of vendor back-and-forth for one big event (own survey, n=2; replaces the unconfirmed 45-minutes-per-vendor figure)
 - **50–200 hours:** a planner's time per couple ([Northwestern Mutual](https://northwesternmutual.com/life-and-money/wedding-planning-guide-10-questions-to-ask-a-wedding-planner))
 
 ## 7. Pricing (two cards, the paid card outlined in sage)
@@ -68,6 +68,9 @@ TaskTie replaces the email back-and-forth with a single checklist each vendor fi
 ## 8. FAQ
 **Do my vendors need an account?**
 No. They get a link, check their tasks, and they're done.
+
+**Can I add my own tasks?**
+Yes. Click **+ Add task**, choose a category or create a new one, and set the time and owner.
 
 **Can I change the default task times?**
 Yes. Every task length is editable, and your changes carry into future weddings.
