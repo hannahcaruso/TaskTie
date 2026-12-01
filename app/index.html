@@ -234,7 +234,8 @@ const PLANNER="planner";
 // ===== state =====
 const KEY="tasktie-v3";
 const fresh=()=>({weddings:[],learned:{},myGaps:[],cur:null,tab:"overview",cv:null,hideTips:false});
-let S;const load=()=>{try{S=JSON.parse(localStorage.getItem(KEY))||fresh();}catch(e){S=fresh();}};load();
+const isDemoW=w=>w.demo||(w.name==="Avery & Jordan"&&w.date==="2027-06-14")||(w.name==="Sam & Riley"&&w.date==="2027-09-04");
+let S;const load=()=>{try{S=JSON.parse(localStorage.getItem(KEY))||fresh();}catch(e){S=fresh();}(S.weddings||[]).forEach(w=>{if(isDemoW(w))w.demo=true;});};load();
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S));}catch(e){}};
 const uid=()=>Math.random().toString(36).slice(2,9);
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
@@ -323,10 +324,10 @@ function dashboard(){
      <li><b>Fix the flags</b> (no owner, two owners, time conflicts) and print your day-of timeline.</li></ol></div>
      <button class="x" title="Hide tips" onclick="S.hideTips=true;render()">×</button></div>`}
   <div class="head"><h1 class="serif" style="font-size:34px">Your weddings</h1>
-   <div class="row" style="flex:none"><button class="btn ghost" onclick="demo()">Load demo weddings</button></div></div>
+   <div class="row" style="flex:none">${S.weddings.some(w=>w.demo)?`<button class="btn ghost" onclick="clearDemo()">Remove demo weddings</button>`:`<button class="btn ghost" onclick="demo()">Load demo weddings</button>`}</div></div>
   ${S.weddings.length>1?`<div style="display:flex;align-items:center;gap:.6rem;margin-bottom:.9rem;flex-wrap:wrap"><span class="sub" style="font-weight:600">Sort by</span><div class="seg" role="group" aria-label="Sort weddings">${[["soon","Soonest date"],["new","Newest added"],["flags","Most flags"]].map(([k,l])=>`<button class="${srt===k?"on":""}" aria-pressed="${srt===k}" onclick="S.sort='${k}';render()">${l}</button>`).join("")}</div></div>`:""}
   <div class="grid">${ws.map(w=>{const s=stats(w),d=daysTo(w.date);return`<div class="wcard" onclick="openW('${w.id}')">
-    <div class="head"><h2 class="serif" style="font-size:22px">${esc(w.name)}</h2>${s.nf?`<span class="chip no">${s.nf} flag${s.nf>1?"s":""}</span>`:w.tasks.length?`<span class="chip ok">✓ No flags</span>`:""}</div>
+    <div class="head"><h2 class="serif" style="font-size:22px">${esc(w.name)}${w.demo?` <span class="chip wait" style="vertical-align:middle">Demo</span>`:""}</h2>${s.nf?`<span class="chip no">${s.nf} flag${s.nf>1?"s":""}</span>`:w.tasks.length?`<span class="chip ok">✓ No flags</span>`:""}</div>
     <div class="sub">${dateStr(w.date)}${d!==null?` · ${d>=0?d+" days to go":"past"}`:""}</div>
     <div class="prog"><i style="width:${s.total?Math.round(s.confirmed/s.total*100):0}%"></i></div>
     <div class="sub">${s.confirmed}/${s.total} vendor tasks confirmed · ${s.emailed}/${w.vendors.length} vendors emailed</div></div>`;}).join("")||`<div class="card empty">No weddings yet. Create one above, or load the demo.</div>`}</div>
@@ -555,7 +556,8 @@ function copyEmail(vid,kind){
 }
 let tt;function toast(m,label,fn){const e=document.getElementById("toast");e.innerHTML=esc(m)+(label?`<button id="tb">${label}</button>`:"");if(fn)document.getElementById("tb").onclick=()=>{fn();e.classList.remove("on");};e.classList.add("on");clearTimeout(tt);tt=setTimeout(()=>e.classList.remove("on"),label?5000:2000);}
 function demo(){
-  const a=newWedding("Avery & Jordan","2027-06-14");a.details={outdoor:true};
+  if(S.weddings.some(w=>w.demo)){toast("Demo weddings are already loaded");return;}
+  const a=newWedding("Avery & Jordan","2027-06-14");a.demo=true;a.details={outdoor:true};
   ["Caterer","Venue coordinator","DJ / band","Photographer","Officiant","Florist","Bar service"].forEach(t=>addVendor(a,t));
   const cat=a.vendors.find(v=>v.type==="Caterer");cat.contact="Maria Lopez";cat.arrival="13:00";cat.loadout="23:59";
   // planner takes most gap tasks; two are left unassigned
@@ -566,12 +568,13 @@ function demo(){
   const cat2=a.vendors[0];cat2.lastContact=today();cat2.log.push({d:today(),t:"call"});cat2.followUp=true;
   a.vendors[1].nextCheck=addDays(today(),-1);
   a.tasks.forEach(t=>t.claims.forEach(c=>{const v=a.vendors.find(v=>v.id===c.v);if(v&&["DJ / band","Officiant"].includes(v.type))c.st="confirmed";}));
-  const b=newWedding("Sam & Riley","2027-09-04");b.details={sparklers:true};
+  const b=newWedding("Sam & Riley","2027-09-04");b.demo=true;b.details={sparklers:true};
   ["Caterer","Photographer","Officiant","Bakery"].forEach(t=>addVendor(b,t));
   b.tasks.filter(t=>t.gap).forEach(t=>t.claims=[{v:PLANNER,st:"confirmed"}]);
   b.vendors.forEach(v=>{v.emailed=true;v.responded=true;});b.tasks.forEach(t=>t.claims.forEach(c=>c.st="confirmed"));
   render();toast("2 demo weddings loaded");
 }
+function clearDemo(){const n=S.weddings.filter(w=>w.demo).length;S.weddings=S.weddings.filter(w=>!w.demo);if(S.cur&&!S.weddings.some(w=>w.id===S.cur))S.cur=null;render();toast(n+" demo wedding"+(n===1?"":"s")+" removed");}
 applyFs();
 addEventListener("hashchange",render);
 addEventListener("storage",()=>{load();render();});
