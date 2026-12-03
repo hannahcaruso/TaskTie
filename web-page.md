@@ -24,7 +24,9 @@
 
 ---
 
-## 1. Hero section (ivory background)
+## 1. Hero section (off-white background)
+**Eyebrow (small line above the headline):** Built for wedding planners · Works for any event
+
 **Headline:** Every task has an owner. Every wedding.
 
 **Subheadline:** TaskTie is the vendor checklist for solo wedding planners. It shows who's doing what and when, and flags anything that slipped through.
@@ -36,7 +38,7 @@
 
 ---
 
-## 2. The problem (blush band)
+## 2. The problem (pale berry pink band)
 **Heading:** Who's moving guests to dinner?
 
 You've emailed 14 vendors. The caterer thinks the venue is filling water glasses, and the venue thinks the caterer is. The photographer booked the couple for photos at the exact time they're supposed to sign the marriage license. You won't find out until the wedding day.
@@ -51,7 +53,12 @@ TaskTie replaces the email back-and-forth with a single checklist each vendor fi
 - **Gaps get flagged:** A coral "No owner" or amber "Two owners" badge appears the moment a task needs you.
 - **Your timeline builds itself:** Every task gets a realistic default time, and a countdown shows what needs to be done by when. Change something and the vendor is asked to re-confirm.
 
-## 5. How it works (numbered steps, sage circles)
+## 4b. The video ("See TaskTie in 30 seconds")
+**Heading:** See TaskTie in 30 seconds
+**Line:** From a late-night inbox to a wedding day where everyone already knows their part.
+*The 30-second ad (`media/ad/tasktie-ad-30s.mp4`) plays here, square, with rounded corners and player controls.*
+
+## 5. How it works (honeydew band, numbered deep-grass circles)
 1. **Add your wedding and vendors:** Enter the couple and date, then add vendors. TaskTie loads the right tasks for each one.
 2. **Send checklists:** Each vendor checks off what they'll handle. No email threads.
 3. **Fix the flags, get your timeline:** Assign what's left and print your day-of run sheet.
@@ -61,7 +68,7 @@ TaskTie replaces the email back-and-forth with a single checklist each vendor fi
 - **2 weeks:** of vendor back-and-forth for one big event (own survey, n=2; replaces the unconfirmed 45-minutes-per-vendor figure)
 - **50–200 hours:** a planner's time per couple ([Northwestern Mutual](https://northwesternmutual.com/life-and-money/wedding-planning-guide-10-questions-to-ask-a-wedding-planner))
 
-## 7. Pricing (two cards, the paid card outlined in sage)
+## 7. Pricing (honeydew band; two cards, the paid card outlined in deep grass with a "Most popular" tag)
 - **Starter: Free.** Your first 3 weddings, full task library, vendor checklists.
 - **Pro: $29/month.** Unlimited weddings, auto timeline, automatic updates.
 
@@ -78,12 +85,18 @@ Yes. Every task length is editable, and your changes carry into future weddings.
 **Does it work for events other than weddings?**
 Yes. TaskTie is built for weddings, but it works for any event with vendors.
 
+**Will it help me keep up with vendors?**
+Yes. Log each email or call, see who's due for a check-in, and hit milestones at 8, 4, 2 and 1 weeks before the wedding.
+
+**Can I take some tasks myself?**
+Yes. "You (planner)" is an owner option for any task, like collecting cards and gifts.
+
 **What happens if the couple changes the dinner time?**
 Update it once and TaskTie shifts the timeline and alerts the vendors it affects.
 
-## 9. Final call to action (ink navy band, white text)
+## 9. Final call to action (deep grass band, white text, light lime button)
 **Headline:** Stop wondering who's filling the water glasses.
 **Button:** Start your first wedding free
 
 ---
-*Footer (ivory, slate text, 14px):* Contact · Privacy policy · Terms · © 2026 TaskTie
+*Footer (off-white, muted text, 14px):* Back to top · Open the app · © 2026 TaskTie
