@@ -10,7 +10,7 @@ MGMT 342 · Module 4 Build
 
 ## The story in one minute
 1. **The problem** ([problem.md](problem.md)): solo wedding planners spend weeks going back and forth with about 13 vendors per wedding, and tasks still slip through. Who moves the guests to dinner? Who fills the water glasses? Why are photos booked during the license signing?
-2. **The evidence** ([evidence.md](evidence.md)): published data on how many weddings and vendors there are, plus my own survey and a classmate test. It's honest about what's proven and what isn't.
+2. **The evidence** ([evidence.md](evidence.md), summarized in [one-pager.pdf](one-pager.pdf)): published data on how many weddings and vendors there are, plus my own survey and a classmate test. It's honest about what's proven and what isn't.
 3. **The app** ([app/](app/index.html)): the fix. Vendors confirm their tasks from one checklist link, TaskTie flags the gaps, and the day-of timeline builds itself.
 4. **The website** ([website/](website/index.html)): explains the problem and the app, built from [web-page.md](web-page.md).
 5. **The video** ([media/ad/tasktie-ad-30s.mp4](media/ad/tasktie-ad-30s.mp4)): a 30-second ad showing the late-night planning chaos, then the same wedding day running smoothly.
@@ -68,6 +68,7 @@ Claude did the building. These choices were mine, and most came from testing and
 | [app/](app/index.html) | **The web app** (one file, runs in any browser) |
 | [website/](website/index.html) | **The website** |
 | [media/ad/](media/ad/) | **The video:** the final MP4, an interactive version of the ad, its audio, and scene stills. Music: "Fun at the Farm" from Mixkit. |
+| [one-pager.pdf](one-pager.pdf) | **Business case on one page** (also [one-pager.html](one-pager.html)): problem, market, cost, evidence, solution, business model, risks |
 | [problem.md](problem.md) | **Business case:** who has the problem and what it costs |
 | [evidence.md](evidence.md) | **Business case:** research, survey, app test, and what's still unproven |
 | [solution.md](solution.md) | How TaskTie solves the problem, features, pricing, risks |

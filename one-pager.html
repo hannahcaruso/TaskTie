@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TaskTie One-Pager</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#2C3A28;--muted:#5D6A57;--primary:#4E7A2E;--grass:#2F4A24;--lime:#8CC152;--limeLt:#C8E6A0;--honey:#F4F8DC;--honeyY:#F8F2C4;--honeyT:#7A6410;--berryT:#B23A62;--berryBg:#FBE3EA;--berryLt:#F4C6D3;--okBg:#D7EDB8;--okT:#2F5418;--border:#E2E9D4}
+@page{size:letter;margin:0}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{background:#E9EDE2}
+body{font:400 10.3px/1.45 Inter,Arial,sans-serif;color:var(--ink);-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.page{width:8.5in;height:11in;margin:0 auto;background:#FAFCF3;padding:.42in .5in .36in;display:flex;flex-direction:column;overflow:hidden}
+h1,h2{font-family:'Playfair Display',Georgia,serif;font-weight:700;line-height:1.1}
+.top{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;padding-bottom:10px;border-bottom:3px solid var(--lime)}
+.brand{display:flex;align-items:center;gap:10px}
+.logo{width:34px;height:34px;border-radius:9px;background:var(--lime);display:grid;place-items:center;flex:none}
+h1{font-size:28px}
+.tag{font-size:11.5px;color:var(--muted);font-weight:500;margin-top:2px}
+.meta{text-align:right;font-size:8.6px;color:var(--muted);line-height:1.5}
+.meta b{color:var(--berryT);letter-spacing:.08em;text-transform:uppercase;font-size:8.2px}
+.pitch{background:var(--grass);color:#fff;border-radius:10px;padding:10px 14px;margin:11px 0 10px;font-size:11.2px;line-height:1.45}
+.pitch b{color:var(--limeLt)}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:13px 18px;flex:1;align-content:start}
+.box h2{font-size:13.5px;margin-bottom:4px;display:flex;align-items:center;gap:6px}
+.box h2 i{display:inline-block;width:6px;height:13px;border-radius:2px;background:var(--lime)}
+.box.pink h2 i{background:var(--berryLt)}.box.honey h2 i{background:#E3D77A}
+ul{margin-left:13px}li{margin:1.5px 0}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin:3px 0 5px}
+.stat{background:#fff;border:1px solid var(--border);border-radius:7px;padding:5px 7px}
+.stat b{display:block;font:700 16px 'Playfair Display',serif;color:var(--primary);line-height:1.1}
+.stat span{font-size:8.2px;color:var(--muted);display:block;line-height:1.25}
+.ex{background:var(--berryBg);border-radius:7px;padding:5px 8px;margin-top:4px}
+.ex li{margin:1px 0}
+.quote{border-left:3px solid var(--berryLt);padding:3px 0 3px 8px;margin-top:5px;font-style:italic;color:#4A4A40}
+table{width:100%;border-collapse:collapse;font-size:8.7px;margin-top:2px}
+th{text-align:left;font-weight:700;color:var(--muted);font-size:7.8px;text-transform:uppercase;letter-spacing:.05em;padding:2px 4px;border-bottom:1px solid var(--border)}
+td{padding:3px 4px;border-bottom:1px solid var(--border);vertical-align:top}
+.chip{display:inline-block;font-size:7.6px;font-weight:700;padding:1px 6px;border-radius:9px;white-space:nowrap}
+.s{background:var(--okBg);color:var(--okT)}.m{background:var(--honeyY);color:var(--honeyT)}.w{background:var(--berryBg);color:var(--berryT)}
+.price{display:flex;gap:6px;margin:3px 0 4px}
+.price div{flex:1;background:#fff;border:1px solid var(--border);border-radius:7px;padding:5px 8px}
+.price div.pro{border:1.5px solid var(--primary)}
+.price b{font:700 15px 'Playfair Display',serif}
+.note{font-size:8px;color:var(--muted);font-style:italic}
+.full{grid-column:1/-1}
+.changes{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.changes>div{background:var(--honey);border-radius:7px;padding:6px 9px}
+.changes b.h{display:block;font-size:9.4px;margin-bottom:2px}
+.foot{margin-top:9px;padding-top:7px;border-top:1px solid var(--border);display:flex;justify-content:space-between;gap:10px;font-size:8.2px;color:var(--muted)}
+.foot b{color:var(--ink)}
+@media screen{.page{margin:20px auto;box-shadow:0 10px 30px rgba(44,58,40,.15)}}
+@media print{html,body{background:#FAFCF3}}
+</style>
+</head>
+<body>
+<div class="page">
+  <header class="top">
+    <div class="brand">
+      <div class="logo"><svg width="20" height="20" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+      <div><h1>TaskTie</h1><div class="tag">Every task, tied to a vendor.</div></div>
+    </div>
+    <div class="meta"><b>Business case · One-pager</b><br>MGMT 342 · Module 4<br>Built for wedding planners · Works for any event</div>
+  </header>
+
+  <div class="pitch"><b>The problem:</b> solo wedding planners spend weeks going back and forth with about 13 vendors per wedding, and tasks still slip through: nobody claims them, two vendors both claim them, or two plans collide. <b>TaskTie</b> gives every vendor one checklist link, flags the gaps automatically, and builds the day-of timeline.</div>
+
+  <div class="grid">
+    <section class="box">
+      <h2><i></i>Who has the problem</h2>
+      <div class="stats">
+        <div class="stat"><b>2.0M</b><span>US weddings in 2025</span></div>
+        <div class="stat"><b>13</b><span>vendors per wedding, on average</span></div>
+        <div class="stat"><b>20–39%</b><span>of couples hire a planner (Gen Z / millennials)</span></div>
+      </div>
+      <ul>
+        <li><b>Primary user:</b> solo, independent wedding planners running 10–14 weddings at once.</li>
+        <li><b>Also:</b> anyone running an event with several vendors. Both survey respondents plan non-wedding events and had the same problem.</li>
+      </ul>
+      <div class="note">Sources: The Wedding Report; The Knot / WeddingPro.</div>
+    </section>
+
+    <section class="box pink">
+      <h2><i></i>What it costs them</h2>
+      <ul>
+        <li><b>Time:</b> weeks of back-and-forth: weekly emails, calls, and follow-ups after every call ("probably over the span of 2 weeks for a big event").</li>
+        <li><b>Money:</b> about <b>$300 of planner time per wedding</b>, or <b>$3,000–$4,300</b> across 10–14 weddings. <span class="note">Estimate: my 10.5 hrs/wedding × BLS median pay of $61,160/yr (≈$29/hr).</span></li>
+        <li><b>Wedding-day mistakes</b> that hurt the flow of the day and the planner's reputation:</li>
+      </ul>
+      <div class="ex"><ul>
+        <li><b>No owner:</b> who moves guests from cocktail hour to dinner?</li>
+        <li><b>Two owners:</b> caterer or venue on the water glasses?</li>
+        <li><b>Conflict:</b> couple photos booked during the license signing.</li>
+      </ul></div>
+    </section>
+
+    <section class="box honey">
+      <h2><i></i>Evidence it's real</h2>
+      <table>
+        <tr><th>Claim</th><th>Evidence</th><th>Strength</th></tr>
+        <tr><td>Many people have it</td><td>Published wedding, vendor and planner data</td><td><span class="chip s">Strong</span></td></tr>
+        <tr><td>Tasks get missed or doubled up</td><td>Both survey respondents said yes; 3 real examples</td><td><span class="chip m">Moderate</span></td></tr>
+        <tr><td>It takes weeks</td><td>Survey: weeks of back-and-forth per event</td><td><span class="chip m">Moderate</span></td></tr>
+        <tr><td>45 min per vendor</td><td>My estimate; survey did not confirm it</td><td><span class="chip w">Unproven</span></td></tr>
+        <tr><td>TaskTie helps</td><td>Classmate test: idea worked, navigation confused</td><td><span class="chip m">Early</span></td></tr>
+      </table>
+      <div class="quote">"When things aren't assigned… things either don't get done or too many people work on the same task at once." (Survey respondent)</div>
+    </section>
+
+    <section class="box">
+      <h2><i></i>The solution: TaskTie</h2>
+      <ul>
+        <li><b>Standard task list</b> for 12 vendor types (90+ tasks), plus suggested and custom tasks in categories.</li>
+        <li><b>One checklist link per vendor:</b> no account needed; vendors confirm what they'll handle.</li>
+        <li><b>Automatic flags:</b> no owner, two owners, and time conflicts, each with a one-click fix.</li>
+        <li><b>Day-of timeline</b> that builds itself and asks vendors to re-confirm any change.</li>
+        <li><b>Countdown and due dates</b> (8, 4, 2 and 1 weeks out), check-in reminders, and follow-up emails.</li>
+      </ul>
+    </section>
+
+    <section class="box honey">
+      <h2><i></i>Business model</h2>
+      <div class="price">
+        <div><span class="note" style="font-style:normal">Starter</span><br><b>Free</b><br>first 3 weddings</div>
+        <div class="pro"><span class="note" style="font-style:normal">Pro</span><br><b>$29/mo</b><br>unlimited weddings</div>
+      </div>
+      <ul>
+        <li><b>Revenue:</b> monthly subscriptions from planners.</li>
+        <li><b>Why they'd pay:</b> $29/month is less than one hour of planner time (≈$29/hr), against about $300 of coordination time per wedding.</li>
+        <li><b>Illustration, not a forecast:</b> 1,000 Pro planners = $348,000 a year.</li>
+      </ul>
+    </section>
+
+    <section class="box pink">
+      <h2><i></i>Risks and next steps</h2>
+      <ul>
+        <li><b>Survey was small</b> (n=2, event planners). <b>Next:</b> survey 3+ working wedding planners.</li>
+        <li><b>Time savings unmeasured.</b> <b>Next:</b> timed test of TaskTie vs. email.</li>
+        <li><b>Will vendors use the link?</b> <b>Next:</b> a planner sends one real checklist.</li>
+        <li><b>Default task times may be off.</b> Planners can edit them, and TaskTie remembers.</li>
+      </ul>
+    </section>
+
+    <section class="box full">
+      <h2><i></i>What changed because of the evidence</h2>
+      <div class="changes">
+        <div><b class="h">After the survey</b>Added a contact rhythm (check-ins, call follow-ups), due dates before the wedding, kinder vendor emails, and lessons learned. Dropped the unproven "45 minutes" claim and widened the audience to any event.</div>
+        <div><b class="h">After the classmate test ("a little overwhelming")</b>Numbered tabs with one "Next" button, a calmer Home page with a countdown, tips behind a "?", tasks grouped into categories, and a cleaner timeline.</div>
+      </div>
+    </section>
+  </div>
+
+  <footer class="foot">
+    <div><b>Try it:</b> app/index.html · website/index.html · media/ad/tasktie-ad-30s.mp4</div>
+    <div><b>Live:</b> hannahcaruso.github.io/TaskTie/website/</div>
+  </footer>
+</div>
+</body>
+</html>
